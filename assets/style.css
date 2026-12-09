@@ -76,3 +76,38 @@
         font-size: 16px !important;
     }
 }
+
+/* ===== THE ECONOMIC PERSPECTIVE — HEADER UPDATE ===== */
+
+.site-header {
+    gap: 25px;
+}
+
+.site-header .main-nav {
+    gap: 36px;
+}
+
+.site-header .main-nav a {
+    font-size: 16px !important;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+}
+
+.site-header .site-logo {
+    width: 90px !important;
+    height: 90px !important;
+    max-width: none;
+    object-fit: contain;
+    display: block;
+}
+
+@media (max-width: 760px) {
+    .site-header .site-logo {
+        width: 70px !important;
+        height: 70px !important;
+    }
+
+    .site-header .main-nav a {
+        font-size: 16px !important;
+    }
+}
