@@ -1,1 +1,6 @@
 
+User-agent: *
+Allow: /
+
+Sitemap: https://esterling-indier.github.io/the-economic-perspective/sitemap.xml
+
